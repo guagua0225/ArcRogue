@@ -1,0 +1,44 @@
+# ============================================
+#  Unreal Engine 项目 .gitignore
+#  原则：只提交「人写的」和「项目配置」，
+#        所有引擎生成物一律排除
+# ============================================
+
+# ---- 引擎生成的构建产物（体积大头，必须排除）----
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+
+# ---- 插件里的同类生成物 ----
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ---- IDE 工程文件（由 .uproject 重新生成，不该进仓库）----
+# 回家拉下来后：右键 .uproject → Generate Visual Studio project files
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.opendb
+*.VC.db
+*.VC.opendb
+.vs/
+.vsconfig
+.idea/
+.vscode/
+*.DotSettings.user
+
+# ---- macOS / Xcode（以防万一）----
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+
+# ---- 其他杂物 ----
+*.stackdump
+*.log
+
+# ---- Rider 自动安装的 RiderLink 插件（每台电脑的 Rider 会自己安装，不进仓库）----
+Plugins/Developer/RiderLink/
